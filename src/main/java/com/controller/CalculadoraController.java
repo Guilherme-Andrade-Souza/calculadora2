@@ -35,7 +35,7 @@ public class CalculadoraController {
 
     @FXML
     public void processarEnter(ActionEvent clique){
-        if(!expressao.toString().equals(0)){
+        if(!expressao.toString().equals("0")){
             String[] numerais = expressao.toString().split(" ");
 
             if (numerais.length == 3) {
