@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.controller.CalculadoraController">
+   <children>
+      <Button onAction="#processarNumero" fx:id="zeroButton" layoutX="50.0" layoutY="316.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="200.0" text="0" />
+      <Button onAction="#processarEnter" fx:id="enterButton" layoutX="349.0" layoutY="266.0" mnemonicParsing="false" prefHeight="100.0" prefWidth="100.0" text="Enter" />
+      <Button onAction="#processarNumero" fx:id="umButton" layoutX="50.0" layoutY="266.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="1" />
+      <Button onAction="#processarNumero" fx:id="doisButton" layoutX="150.0" layoutY="266.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="2" />
+      <Button onAction="#processarNumero" fx:id="tresButton" layoutX="250.0" layoutY="266.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="3" />
+      <Button onAction="#processarOperacao" fx:id="maisButton" layoutX="350.0" layoutY="166.0" mnemonicParsing="false" prefHeight="100.0" prefWidth="100.0" text="+" />
+      <Button onAction="#processarNumero" fx:id="quatroButton" layoutX="50.0" layoutY="216.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="4" />
+      <Button onAction="#processarNumero" fx:id="cincoButton" layoutX="150.0" layoutY="216.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="5" />
+      <Button onAction="#processarNumero" fx:id="seisButton" layoutX="250.0" layoutY="216.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="6" />
+      <Button onAction="#processarNumero" fx:id="seteButton" layoutX="50.0" layoutY="166.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="7" />
+      <Button onAction="#processarNumero" fx:id="oitoButton" layoutX="150.0" layoutY="166.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="8" />
+      <Button onAction="#processarNumero" fx:id="noveButton" layoutX="250.0" layoutY="166.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="9" />
+      <Button onAction="#processarOperacao" fx:id="divisaoButton" layoutX="50.0" layoutY="116.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="/" />
+      <Button onAction="#processarOperacao" fx:id="multiplicacaoButton" layoutX="150.0" layoutY="116.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="*" />
+      <Button onAction="#processarOperacao" fx:id="menosButton" layoutX="250.0" layoutY="116.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="-" />
+      <Button onAction="#processarDelete" fx:id="deleteButton" layoutX="350.0" layoutY="116.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="100.0" text="Delete"/>
+      <Label fx:id="telaResultado" layoutX="35.0" layoutY="35.0" prefHeight="60.0" prefWidth="440.0" style="-fx-background-color: grey;" text="0" textAlignment="RIGHT" wrapText="true" />
+   </children></AnchorPane>
+
